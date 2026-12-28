@@ -1,28 +1,59 @@
-# Tapedeck
+<p align="center">
+  <img src="./tapedeck.png" width="116" alt="Tapedeck">
+</p>
 
-Tapedeck ist ein Windows-Musikplayer für lokale Musik und Netzlaufwerke. Seine Bibliotheksansicht ist eine Hommage an Windows Media Player Legacy.
+<h1 align="center">Tapedeck</h1>
 
-**Vielen Dank an coockiep für den Namensvorschlag „Tapedeck“!**
+<p align="center">
+  <strong>Deine Musiksammlung auf Windows</strong><br>
+  Lokale Ordner und Netzlaufwerke · Deutsch und Englisch · Windows 11 x64
+</p>
 
-Tapedeck ist Closed Source und noch in Entwicklung. Es gibt noch keinen öffentlichen Installer. [Feedback und Fehler melden](https://github.com/spagettifritz/Tapedeck-Public/issues). Bitte keine persönlichen Daten oder vollständigen Protokolle veröffentlichen.
+<p align="center">
+  <a href="#english">English</a> &nbsp;·&nbsp;
+  <a href="https://github.com/spagettifritz/Tapedeck-Public/releases">Releases</a> &nbsp;·&nbsp;
+  <a href="https://github.com/spagettifritz/Tapedeck-Public/issues">Feedback</a>
+</p>
 
-## Einstieg
+> [!NOTE]
+> **In Entwicklung.** Es gibt noch keinen öffentlichen Installer. Die erste Vorschau erscheint unter [Releases](https://github.com/spagettifritz/Tapedeck-Public/releases).
 
-1. Über „Neue Kollektion“ einen Namen und die Musikordner auswählen.
-2. Unter „Albuminterpreten“ einen Eintrag per Doppelklick öffnen. Ein Klick markiert ihn. Beim Zurückgehen bleibt die Markierung erhalten. Oben lässt sich die Reihenfolge der Alben nach Namen oder Jahr wählen. „Alben“ öffnet die Coverübersicht.
-3. Ein Doppelklick übernimmt die angezeigte Titelliste in die Warteschlange. Alt+Links führt zurück zur Übersicht.
-4. Rechts zwischen Songtext und Warteschlange wechseln. Änderungen im Editor werden nach Bestätigung direkt in der Musikdatei gespeichert.
+Tapedeck ist ein Musikplayer für alle, die ihre Musik selbst sammeln. Die Bibliotheksansicht ist eine Hommage an den Windows Media Player Legacy. Öffne einen Albuminterpreten, blättere durch die Alben nach Erscheinungsjahr und wähle direkt neben dem Cover den Titel, mit dem du starten möchtest.
 
-## Darstellung
+## Eine Sammlung, mehrere Ansichten
 
-Über die Farbpalette wählst du Hell, Grau oder Dunkel. Tapedeck merkt sich die Akzentfarbe für jeden Modus. Das Fenstersymbol folgt dem Modus. Die Verknüpfung verwendet standardmäßig die graue Kassette. Für eigene Verknüpfungen liegen die helle und dunkle Variante im Unterordner Icons der Installation.
+Deine Alben liegen auf dem NAS, einzelne Downloads auf dem PC? Lege für beide eigene Kollektionen an. In der einen kannst du ganze Diskografien durchstöbern, in der anderen nach Genre und Jahr suchen. Tapedeck merkt sich Sortierung, Spalten und Spaltenbreiten für jede Ansicht.
 
-## Stand der Vorschau
+| Bereich | Was du damit machen kannst |
+| --- | --- |
+| **Bibliothek** | Nach Albuminterpret, Album, Genre oder Jahr stöbern. Mehrfachalben zeigen die einzelnen CDs getrennt. |
+| **Wiedergabe** | Per Doppelklick die aktuelle Titelliste übernehmen. Danach weitersuchen, ohne die Warteschlange zu verändern. |
+| **Musikpflege** | Titel direkt mit Sternen bewerten, gemeinsame Metadaten bearbeiten und Cover aus den Dateien oder dem Albumordner anzeigen. |
+| **Songtexte** | Den Text zum laufenden Titel lesen oder rechts zur Warteschlange wechseln. Songtexte lassen sich im eigenen Editor bearbeiten. |
+| **Darstellung** | Zwischen Hell, Grau und Dunkel wechseln und für jeden Modus eine eigene Akzentfarbe wählen. |
 
-Windows x64, Deutsch und Englisch. Die private Vorschau verwendet die Windows-Audiowiedergabe. Formatunterstützung hängt vom System ab. Gerätewahl und lückenlose Übergänge sind in diesem Paket nicht zugesichert. Die Updateprüfung verwendet bisher ausschließlich einen lokalen Testordner. Die Anwendung bleibt Closed Source.
+## Feedback und Fehlerberichte
+
+[Öffne ein Issue](https://github.com/spagettifritz/Tapedeck-Public/issues/new) und beschreibe kurz, was du gemacht hast, was du erwartet hast und was passiert ist. Bei einem Fehler helfen auch die Tapedeck-Version und deine Windows-Version.
+
+**Issues sind öffentlich.** Entferne persönliche Daten, Dateipfade und Freigabenamen aus Screenshots. Wenn du über Tapedeck einen Fehlerbericht gesendet hast, genügt im Issue die Berichtsnummer. Den technischen Bericht kannst du vor dem Senden ansehen.
 
 ## English
 
-Tapedeck is closed source and under development. No public installer is available yet. [Feedback and bug reports](https://github.com/spagettifritz/Tapedeck-Public/issues) are welcome. Please keep personal data and complete logs out of public issues.
+**Tapedeck is a Windows music player for your own music files.** Inspired by Windows Media Player Legacy, it puts album artwork, track details and playback controls in one library view. The interface is available in English and German.
 
-Tapedeck is a Windows music player for local folders and network shares. **Thanks to coockiep for suggesting the name!** Create a collection, browse album artists or albums, and double-click a track to play the displayed list. Click a card to select it and double-click to open it. Alt+Left returns to the overview with the selection intact. The palette menu offers Light, Grey and Dark with separate accent colors. The window icon follows the theme. Alternative shortcut icons are in the installed Icons folder. The private x64 preview uses Windows audio and a local update feed. Codec support depends on Windows. Device selection and gapless playback are not guaranteed in this package.
+**In development.** There is no public installer yet. The first preview will be available on the [Releases page](https://github.com/spagettifritz/Tapedeck-Public/releases).
+
+- Browse local folders and network shares in separate collections. Each view remembers its own columns, widths and sort order.
+- Explore an artist’s albums by release year, with separate sections for each disc.
+- Double-click a track to queue the current list. Keep browsing without changing playback.
+- Rate tracks, edit shared tags and switch between lyrics and the queue. Choose a separate accent colour for each of the three themes.
+
+[Report a problem or suggest a feature](https://github.com/spagettifritz/Tapedeck-Public/issues/new). Include the steps to reproduce the issue and your Tapedeck and Windows versions. Issues are public. Keep personal details and logs private. If you sent a diagnostic report from the app, share just its report ID.
+
+---
+
+<p align="center">
+  <strong>Tapedeck</strong> · Closed Source<br>
+  Danke an <strong>coockiep</strong> für den Namensvorschlag · Thanks to <strong>coockiep</strong> for suggesting the name
+</p>
